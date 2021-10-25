@@ -1,8 +1,8 @@
 Welcome to the cirtap wiki!
 
 * [Installation](installation)
-* Usage
-  - Mirror
+* Usage: `cirtap <subcommand>`, where subcommands are:
+  - [`mirror`](mirror)
   - rest
 
 
