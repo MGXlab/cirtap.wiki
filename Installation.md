@@ -1,5 +1,3 @@
-# Insallation
-
 ## pip
 
 ```
