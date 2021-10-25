@@ -1,6 +1,6 @@
 Welcome to the cirtap wiki!
 
-* Installation
+* [Installation](installation)
 * Usage
   - Mirror
   - rest
