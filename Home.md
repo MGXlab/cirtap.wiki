@@ -1,8 +1,9 @@
 Welcome to the cirtap wiki!
 
 * [Installation](installation)
-* Usage: `cirtap <subcommand>`, where subcommands are:
+* Usage: `cirtap <subcommand>`, where a subcommand is one of the following:
   - [`mirror`](mirror)
-  - rest
+  - [`index`](index)
+  - [`collect`](collect)
 
 
