@@ -1,7 +1,7 @@
 This is still shaping up. Packages are available on pypi and conda but these were put there mostly as a packaging test. To get the latest version you should use the main branch of the repo for now. If you want to mess with the code install in editable mode (option `-e` with pip.
 
 ```
-$ git clone 
+$ git clone https://github.com/MGXlab/cirtap.git
 $ cd cirtap
 
 # Recommended: create a conda/virtual env
