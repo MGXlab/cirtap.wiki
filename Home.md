@@ -1,6 +1,6 @@
 Welcome to the cirtap wiki!
 
-* [Installation](installation)
+* [Install](installation)
 * Usage: `cirtap <subcommand>`, where a subcommand is one of the following:
   - [`best`](best)
   - [`index`](index)
