@@ -1,4 +1,4 @@
-* Home
+* [Home](home)
 * Installation(installation)
 * Modules
   * [best](best)
