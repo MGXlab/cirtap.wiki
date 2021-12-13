@@ -1,5 +1,5 @@
 * [Home](home)
-* Installation(installation)
+* [Install](installation)
 * Modules
   * [best](best)
   * [collect](collect)
