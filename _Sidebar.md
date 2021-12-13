@@ -1,5 +1,5 @@
-* About
-* Installation(install)
+* Home
+* Installation(installation)
 * Modules
   * [best](best)
   * [collect](collect)
